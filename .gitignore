@@ -34,3 +34,6 @@ desktop.ini
 .cache/
 .tmp/
 *.tmp
+
+#release
+release/
